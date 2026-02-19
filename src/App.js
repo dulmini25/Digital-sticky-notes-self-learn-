@@ -1,25 +1,28 @@
-import logo from './logo.svg';
-import './App.css';
+import { Box, Heading } from "@chakra-ui/react";
+import { motion } from "framer-motion";
+
+const MotionBox = motion(Box);
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Box p={5}>
+      <Heading mb={4}>Sticky Note Demo</Heading>
+
+      <MotionBox
+        drag
+        bg="yellow.200"
+        w="200px"
+        h="200px"
+        p={3}
+        borderRadius="md"
+        boxShadow="md"
+        cursor="grab"
+      >
+        Drag Me 🚀
+      </MotionBox>
+    </Box>
   );
 }
 
 export default App;
+
